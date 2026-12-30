@@ -1,0 +1,11 @@
+{
+  "name": "BitsetKit",
+  "slug": "bitsetkit",
+  "topic": "位集工具（固定/动态位集、置位/清位/翻转、与或非异或、位计数与首个置位查找、区间操作、迭代置位下标、字节/整数/字符串互转、CLI）",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 40,
+  "tests_total": 40,
+  "updated_at": "2026-12-30T12:29:07+08:00",
+  "note": "去重：已扫全部 status.json name 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit，无 BitsetKit 且无位集功能重复（BloomForgeKit 为布隆过滤器）；web 搜索 GitHub 精确名 bitsetkit 无同名仓库命中（仅 BitsKit/bitkit/bitset 等近名），保留原名。本地完成：零依赖 Python，40/40 测试全过（含全新复制目录复跑），MIT，三语 README，git 3 条 Angular 提交无远程，未发布、未推送、未用令牌"
+}
